@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+  <title>Le site de Pascal Delfosse - Artiste Contemporain</title>
+
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+                          
+<!-- Lier le menu social -->
+  <link rel="stylesheet" type="text/css" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+  <script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js"></script>
+
+<!-- menu social --> 
+  <nav class="social-menu">
+    <ul>
+      <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank">Pinterest</a></li>
+      <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank">Flickr</a></li>
+      <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank">Tumblr</a></li>
+      <li><a href="https://x.com/PascalDelfossee" target="_blank">X</a></li>
+      
+      <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank">YouTube</a></li>
+    </ul> 
+  </nav>
+
+<!-- Lier le fichier JavaScript du menu -->
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+    
+</head>
+
+<body>
+
+<!-- Le menu sera injecté ici -->
+<header></header>
+
+
+
+    
+<audio controls autoplay autoplay loop >
+        <source src="Future-Remix.mp3" type="audio/mpeg">
+</audio>
+
+<script type="text/javascript" src="js/scroller.js"></script>
+
+<div align="center"><p>&nbsp;</p>
+	&nbsp;<table border="6" width="64%" bordercolorlight="#FFFF00" cellspacing="5" cellpadding="7" bordercolordark="#FF6600">
+	<tr>
+		<td align="center"><p align="center"><a href="index.html"><img border="0" src="home.gif" width="60" height="60"></a></p></td>
+		<td align="center"><a href="000.html">
+		<img border="0" src="Page01.gif" width="143" height="40"></a></td>
+		<td align="center"><a href="050.html">
+		<img border="0" src="Page02.gif" width="148" height="40"></a></td>
+		<td align="center"><a href="100.html">
+		<img border="0" src="Page03.gif" width="149" height="40"></a></td>
+		<td align="center"><a href="150.html">
+		<img border="0" src="Page04.gif" width="151" height="40"></a></td>
+		<td align="center"><a href="200.html">
+		<img border="0" src="Page05.gif" width="148" height="40"></a></td>
+	</tr>
+	</table>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><img border="0" src="Dolls/000/09.png" width="340" height="340">
+<img border="0" src="Dolls/000/23.png" width="340" height="340">
+<img border="0" src="Dolls/000/32.png" width="340" height="340">
+<img border="0" src="Dolls/000/41.png" width="340" height="340">
+<img border="0" src="Dolls/000/44.png" width="340" height="340"></p>
+<p>&nbsp;</p>	
+
+
+
+
+   <script>
+        function getRandomPastelColor() {
+            const r = Math.floor(Math.random() * 128 + 128); // Valeurs entre 128 et 255
+            const g = Math.floor(Math.random() * 128 + 128); // Valeurs entre 128 et 255
+            const b = Math.floor(Math.random() * 128 + 128); // Valeurs entre 128 et 255
+            return `rgb(${r}, ${g}, ${b})`; // Retourne une couleur pastel
+        }
+
+        function changeCellColor() {
+            const cells = document.querySelectorAll('td');
+            cells.forEach(cell => {
+                const randomColor = getRandomPastelColor();
+                cell.style.backgroundColor = randomColor; // Change la couleur des cellules
+            });
+        }
+
+        function changeBackgroundColor() {
+            const randomColor = getRandomPastelColor();
+            document.body.style.backgroundColor = randomColor; // Change la couleur de fond
+        }
+
+        setInterval(changeCellColor, 2000); // Change la couleur des cellules toutes les 2 secondes
+        setInterval(changeBackgroundColor, 3000); // Change la couleur de fond toutes les 3 secondes
+    </script>
+    
+     
+</body>
+</html>
